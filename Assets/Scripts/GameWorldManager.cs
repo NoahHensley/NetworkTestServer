@@ -5,6 +5,7 @@ public class GameWorldManager : NetworkBehaviour
 {
     public GameObject worldMapParent;
 
+    /**
     public override void OnStartServer()
     {
         foreach (Transform child in worldMapParent.transform)
@@ -13,5 +14,6 @@ public class GameWorldManager : NetworkBehaviour
             NetworkServer.Spawn(obj);
         }
     }
+    **/
 
 }

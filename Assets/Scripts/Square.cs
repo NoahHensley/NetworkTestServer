@@ -4,6 +4,8 @@ using Mirror;
 [RequireComponent(typeof(Rigidbody2D))]
 public class Square : NetworkBehaviour
 {
+    public string username;
+
     public float moveSpeed = 5f;
     private Rigidbody2D rb;
 
